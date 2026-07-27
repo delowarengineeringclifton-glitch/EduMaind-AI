@@ -1,0 +1,6 @@
+{
+  "name": "EduMind AI",
+  "description": "Advanced AI Learning & Research Assistant. Learn any subject, solve step-by-step problems, process PDFs/notes, analyze diagrams & handwriting, generate quizzes, flashcards, study plans, and research summaries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
